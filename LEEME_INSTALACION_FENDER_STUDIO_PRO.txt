@@ -1,0 +1,29 @@
+====================================================================
+API 2500-X LILAC PRO v3.0 (v3.0.2) - GENERADOR DE INSTALADOR .EXE
+====================================================================
+
+OPCIÓN A: GENERAR EL INSTALADOR .EXE EN LA NUBE (SIN INSTALAR NADA EN TU PC)
+----------------------------------------------------------------------------
+1. Crea una cuenta gratuita en https://github.com y crea un repositorio nuevo
+   (puede ser Privado o Público, por ejemplo: "api-2500x-vst3").
+2. Descomprime este ZIP en tu ordenador y sube TODOS los archivos y carpetas
+   a ese repositorio de GitHub (asegúrate de subir también la carpeta oculta
+   ".github/workflows/build.yml").
+3. En tu repositorio de GitHub, haz clic en la pestaña superior "Actions".
+4. Verás el flujo "Build Windows x64 VST3 & EXE Installer" ejecutándose
+   automáticamente (si no empieza solo, haz clic en "Run workflow").
+5. Espera unos 3-4 minutos a que salga el check verde.
+6. Entra en esa ejecución y abajo, en "Artifacts", descarga:
+   "Instalar_API_2500X_LilacPro_v3_Win64"
+7. Descomprime ese archivo y haz doble clic en:
+   Instalar_API_2500X_LilacPro_v3_Win64.exe
+   Te instalará el plugin VST3 automáticamente en Windows 11 Pro (64 bits)
+   sin necesidad de programas externos.
+
+OPCIÓN B: COMPILAR EN TU PROPIO WINDOWS 11 PRO
+----------------------------------------------------------------------------
+1. Instala Visual Studio Community ("Desarrollo para el escritorio con C++")
+   y CMake (marcando "Add CMake to system PATH").
+2. Haz clic derecho en "COMPILAR_VST3_WINDOWS.bat" -> "Ejecutar como administrador".
+3. Si además quieres crear el .exe tú mismo en tu PC, instala Inno Setup 6
+   y compila el archivo "installer_win64.iss".
