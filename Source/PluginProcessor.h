@@ -12,6 +12,7 @@ struct PresetState {
 class API2500XAudioProcessor : public juce::AudioProcessor {
 public:
     API2500XAudioProcessor();
+static constexpr float kRatioVals[6] = { 1.5f, 2.0f, 3.0f, 4.0f, 6.0f, 10.0f };
     ~API2500XAudioProcessor() override;
 
     void prepareToPlay (double sampleRate, int samplesPerBlock) override;
@@ -32,7 +33,7 @@ public:
     int getCurrentProgram() override { return currentProgramIdx; }
     void setCurrentProgram (int index) override;
     const juce::String getProgramName (int index) override;
-    void changeProgramName (int index, const juce::String&) override {}
+    void changeProgramName (int index, const juce::String& index) override {}
 
     void getStateInformation (juce::MemoryBlock& destData) override;
     void setStateInformation (const void* data, int sizeInBytes) override;
